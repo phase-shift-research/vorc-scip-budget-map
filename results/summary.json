@@ -1,0 +1,540 @@
+{
+  "reconcile": {
+    "n_rows": 446,
+    "n_instances": 223,
+    "vorc_status_ok": 21,
+    "vorc_chk_pass": 21,
+    "scip_status_ok": 33,
+    "scip_chk_pass": 28,
+    "scip_chk_timeout_ok": 5,
+    "rescued_5_details": [
+      {
+        "instance": "n5-3",
+        "status": "OK",
+        "chk_result": "CHK_TIMEOUT",
+        "solve_time_s": 1673.881,
+        "chk_time_s": 3600.189,
+        "cert_size_bytes": 4706285064,
+        "cert_size_gb": 4.706285064
+      },
+      {
+        "instance": "neos-860300",
+        "status": "OK",
+        "chk_result": "CHK_TIMEOUT",
+        "solve_time_s": 2371.623,
+        "chk_time_s": 3601.402,
+        "cert_size_bytes": 8525113087,
+        "cert_size_gb": 8.525113087
+      },
+      {
+        "instance": "ns1830653",
+        "status": "OK",
+        "chk_result": "CHK_TIMEOUT",
+        "solve_time_s": 2174.775,
+        "chk_time_s": 3603.492,
+        "cert_size_bytes": 4154065929,
+        "cert_size_gb": 4.154065929
+      },
+      {
+        "instance": "piperout-08",
+        "status": "OK",
+        "chk_result": "CHK_TIMEOUT",
+        "solve_time_s": 1367.97,
+        "chk_time_s": 3600.523,
+        "cert_size_bytes": 3248983563,
+        "cert_size_gb": 3.248983563
+      },
+      {
+        "instance": "piperout-27",
+        "status": "OK",
+        "chk_result": "CHK_TIMEOUT",
+        "solve_time_s": 2091.213,
+        "chk_time_s": 3600.889,
+        "cert_size_bytes": 4543591372,
+        "cert_size_gb": 4.543591372
+      }
+    ],
+    "vorc_max_cert_bytes": 1056039261,
+    "scip_max_cert_bytes": 9361570003,
+    "vorc_median_cert_bytes": 3669636,
+    "scip_median_cert_bytes": 584037198.5,
+    "scip_pass_under_vorc_max": 16
+  },
+  "total_impl_a_b_mismatches": 0,
+  "scenarios": {
+    "raw_1x": {
+      "n_vorc_pass": 21,
+      "n_scip_pass": 28,
+      "n_time_bounds": 50,
+      "n_size_bounds": 50,
+      "n_cells": 2500,
+      "impl_a_b_mismatches": 0,
+      "grid_cells_win": {
+        "vorc": 2328,
+        "scip": 82,
+        "tie": 90
+      },
+      "grid_cells_pct": {
+        "vorc": 93.12,
+        "scip": 3.28,
+        "tie": 3.6
+      },
+      "log_area_frac_3600s_10GB": {
+        "vorc": 0.6114225569946317,
+        "scip": 0.031938833278330754,
+        "tie": 0.3566386097270395
+      },
+      "max_size_mb_vorc_beats_scip_at_3600s": 1594.825006,
+      "vorc_wins_all_tested_10mb_to_max_3600": true,
+      "max_size_mb_vorc_beats_scip_at_unlim_t": 2921.139063,
+      "vorc_wins_all_tested_10mb_to_max_unlim": true,
+      "bench_table_vorc_vs_scip": [
+        {
+          "time_s": 300,
+          "10MB": "12:2",
+          "50MB": "13:2",
+          "100MB": "13:3",
+          "500MB": "13:3",
+          "1000MB": "13:3",
+          "5000MB": "13:3",
+          "unlimited": "13:3"
+        },
+        {
+          "time_s": 600,
+          "10MB": "13:3",
+          "50MB": "16:3",
+          "100MB": "16:4",
+          "500MB": "16:5",
+          "1000MB": "16:5",
+          "5000MB": "16:5",
+          "unlimited": "16:5"
+        },
+        {
+          "time_s": 1800,
+          "10MB": "14:3",
+          "50MB": "18:5",
+          "100MB": "18:8",
+          "500MB": "18:12",
+          "1000MB": "18:12",
+          "5000MB": "18:14",
+          "unlimited": "18:14"
+        },
+        {
+          "time_s": 3600,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "20:21",
+          "unlimited": "20:21"
+        },
+        {
+          "time_s": 7200,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "21:25",
+          "unlimited": "21:28"
+        }
+      ]
+    },
+    "rescued_420s_1x": {
+      "n_vorc_pass": 21,
+      "n_scip_pass": 33,
+      "n_time_bounds": 55,
+      "n_size_bounds": 55,
+      "n_cells": 3025,
+      "impl_a_b_mismatches": 0,
+      "grid_cells_win": {
+        "vorc": 2715,
+        "scip": 213,
+        "tie": 97
+      },
+      "grid_cells_pct": {
+        "vorc": 89.75206611570248,
+        "scip": 7.041322314049586,
+        "tie": 3.206611570247934
+      },
+      "log_area_frac_3600s_10GB": {
+        "vorc": 0.6104963733239385,
+        "scip": 0.0344946705222842,
+        "tie": 0.3550089561537777
+      },
+      "max_size_mb_vorc_beats_scip_at_3600s": 1594.825006,
+      "vorc_wins_all_tested_10mb_to_max_3600": true,
+      "max_size_mb_vorc_beats_scip_at_unlim_t": 2921.139063,
+      "vorc_wins_all_tested_10mb_to_max_unlim": true,
+      "bench_table_vorc_vs_scip": [
+        {
+          "time_s": 300,
+          "10MB": "12:2",
+          "50MB": "13:2",
+          "100MB": "13:3",
+          "500MB": "13:3",
+          "1000MB": "13:3",
+          "5000MB": "13:3",
+          "unlimited": "13:3"
+        },
+        {
+          "time_s": 600,
+          "10MB": "13:3",
+          "50MB": "16:3",
+          "100MB": "16:4",
+          "500MB": "16:5",
+          "1000MB": "16:5",
+          "5000MB": "16:5",
+          "unlimited": "16:5"
+        },
+        {
+          "time_s": 1800,
+          "10MB": "14:3",
+          "50MB": "18:5",
+          "100MB": "18:8",
+          "500MB": "18:12",
+          "1000MB": "18:12",
+          "5000MB": "18:15",
+          "unlimited": "18:15"
+        },
+        {
+          "time_s": 3600,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "20:25",
+          "unlimited": "20:26"
+        },
+        {
+          "time_s": 7200,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "21:29",
+          "unlimited": "21:33"
+        }
+      ]
+    },
+    "rescued_0s_1x": {
+      "n_vorc_pass": 21,
+      "n_scip_pass": 33,
+      "n_time_bounds": 55,
+      "n_size_bounds": 55,
+      "n_cells": 3025,
+      "impl_a_b_mismatches": 0,
+      "grid_cells_win": {
+        "vorc": 2732,
+        "scip": 203,
+        "tie": 90
+      },
+      "grid_cells_pct": {
+        "vorc": 90.31404958677686,
+        "scip": 6.710743801652892,
+        "tie": 2.975206611570248
+      },
+      "log_area_frac_3600s_10GB": {
+        "vorc": 0.6104570125202861,
+        "scip": 0.03464918045664181,
+        "tie": 0.35489380702307055
+      },
+      "max_size_mb_vorc_beats_scip_at_3600s": 1594.825006,
+      "vorc_wins_all_tested_10mb_to_max_3600": true,
+      "max_size_mb_vorc_beats_scip_at_unlim_t": 2921.139063,
+      "vorc_wins_all_tested_10mb_to_max_unlim": true,
+      "bench_table_vorc_vs_scip": [
+        {
+          "time_s": 300,
+          "10MB": "12:2",
+          "50MB": "13:2",
+          "100MB": "13:3",
+          "500MB": "13:3",
+          "1000MB": "13:3",
+          "5000MB": "13:3",
+          "unlimited": "13:3"
+        },
+        {
+          "time_s": 600,
+          "10MB": "13:3",
+          "50MB": "16:3",
+          "100MB": "16:4",
+          "500MB": "16:5",
+          "1000MB": "16:5",
+          "5000MB": "16:5",
+          "unlimited": "16:5"
+        },
+        {
+          "time_s": 1800,
+          "10MB": "14:3",
+          "50MB": "18:5",
+          "100MB": "18:8",
+          "500MB": "18:12",
+          "1000MB": "18:12",
+          "5000MB": "18:16",
+          "unlimited": "18:16"
+        },
+        {
+          "time_s": 3600,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "20:25",
+          "unlimited": "20:26"
+        },
+        {
+          "time_s": 7200,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "21:29",
+          "unlimited": "21:33"
+        }
+      ]
+    },
+    "rescued_420s_scip_chk_0.5x": {
+      "n_vorc_pass": 21,
+      "n_scip_pass": 33,
+      "n_time_bounds": 55,
+      "n_size_bounds": 55,
+      "n_cells": 3025,
+      "impl_a_b_mismatches": 0,
+      "grid_cells_win": {
+        "vorc": 2676,
+        "scip": 242,
+        "tie": 107
+      },
+      "grid_cells_pct": {
+        "vorc": 88.46280991735537,
+        "scip": 8.0,
+        "tie": 3.5371900826446283
+      },
+      "log_area_frac_3600s_10GB": {
+        "vorc": 0.6065159917590666,
+        "scip": 0.037147264695636555,
+        "tie": 0.35633674354529826
+      },
+      "max_size_mb_vorc_beats_scip_at_3600s": 1594.825006,
+      "vorc_wins_all_tested_10mb_to_max_3600": true,
+      "max_size_mb_vorc_beats_scip_at_unlim_t": 2921.139063,
+      "vorc_wins_all_tested_10mb_to_max_unlim": true,
+      "bench_table_vorc_vs_scip": [
+        {
+          "time_s": 300,
+          "10MB": "12:2",
+          "50MB": "13:2",
+          "100MB": "13:3",
+          "500MB": "13:3",
+          "1000MB": "13:3",
+          "5000MB": "13:3",
+          "unlimited": "13:3"
+        },
+        {
+          "time_s": 600,
+          "10MB": "13:3",
+          "50MB": "16:3",
+          "100MB": "16:4",
+          "500MB": "16:6",
+          "1000MB": "16:6",
+          "5000MB": "16:6",
+          "unlimited": "16:6"
+        },
+        {
+          "time_s": 1800,
+          "10MB": "14:3",
+          "50MB": "18:5",
+          "100MB": "18:8",
+          "500MB": "18:13",
+          "1000MB": "18:15",
+          "5000MB": "18:19",
+          "unlimited": "18:19"
+        },
+        {
+          "time_s": 3600,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "20:28",
+          "unlimited": "20:30"
+        },
+        {
+          "time_s": 7200,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "21:29",
+          "unlimited": "21:33"
+        }
+      ]
+    },
+    "rescued_420s_scip_chk_0.1x": {
+      "n_vorc_pass": 21,
+      "n_scip_pass": 33,
+      "n_time_bounds": 55,
+      "n_size_bounds": 55,
+      "n_cells": 3025,
+      "impl_a_b_mismatches": 0,
+      "grid_cells_win": {
+        "vorc": 2667,
+        "scip": 261,
+        "tie": 97
+      },
+      "grid_cells_pct": {
+        "vorc": 88.16528925619835,
+        "scip": 8.62809917355372,
+        "tie": 3.206611570247934
+      },
+      "log_area_frac_3600s_10GB": {
+        "vorc": 0.6043293879801112,
+        "scip": 0.03919851187319968,
+        "tie": 0.35647210014668534
+      },
+      "max_size_mb_vorc_beats_scip_at_3600s": 1594.825006,
+      "vorc_wins_all_tested_10mb_to_max_3600": true,
+      "max_size_mb_vorc_beats_scip_at_unlim_t": 2921.139063,
+      "vorc_wins_all_tested_10mb_to_max_unlim": true,
+      "bench_table_vorc_vs_scip": [
+        {
+          "time_s": 300,
+          "10MB": "12:2",
+          "50MB": "13:2",
+          "100MB": "13:3",
+          "500MB": "13:4",
+          "1000MB": "13:4",
+          "5000MB": "13:4",
+          "unlimited": "13:4"
+        },
+        {
+          "time_s": 600,
+          "10MB": "13:3",
+          "50MB": "16:3",
+          "100MB": "16:4",
+          "500MB": "16:6",
+          "1000MB": "16:7",
+          "5000MB": "16:7",
+          "unlimited": "16:7"
+        },
+        {
+          "time_s": 1800,
+          "10MB": "14:3",
+          "50MB": "18:5",
+          "100MB": "18:8",
+          "500MB": "18:13",
+          "1000MB": "18:15",
+          "5000MB": "18:22",
+          "unlimited": "18:23"
+        },
+        {
+          "time_s": 3600,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "20:29",
+          "unlimited": "20:33"
+        },
+        {
+          "time_s": 7200,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "21:29",
+          "unlimited": "21:33"
+        }
+      ]
+    },
+    "rescued_0s_scip_chk_0.0x": {
+      "n_vorc_pass": 21,
+      "n_scip_pass": 33,
+      "n_time_bounds": 55,
+      "n_size_bounds": 55,
+      "n_cells": 3025,
+      "impl_a_b_mismatches": 0,
+      "grid_cells_win": {
+        "vorc": 2654,
+        "scip": 265,
+        "tie": 106
+      },
+      "grid_cells_pct": {
+        "vorc": 87.73553719008264,
+        "scip": 8.760330578512397,
+        "tie": 3.5041322314049586
+      },
+      "log_area_frac_3600s_10GB": {
+        "vorc": 0.6032411972550448,
+        "scip": 0.03987439363869653,
+        "tie": 0.35688440910625663
+      },
+      "max_size_mb_vorc_beats_scip_at_3600s": 1594.825006,
+      "vorc_wins_all_tested_10mb_to_max_3600": true,
+      "max_size_mb_vorc_beats_scip_at_unlim_t": 2921.139063,
+      "vorc_wins_all_tested_10mb_to_max_unlim": true,
+      "bench_table_vorc_vs_scip": [
+        {
+          "time_s": 300,
+          "10MB": "12:2",
+          "50MB": "13:2",
+          "100MB": "13:3",
+          "500MB": "13:4",
+          "1000MB": "13:4",
+          "5000MB": "13:4",
+          "unlimited": "13:4"
+        },
+        {
+          "time_s": 600,
+          "10MB": "13:3",
+          "50MB": "16:3",
+          "100MB": "16:4",
+          "500MB": "16:6",
+          "1000MB": "16:7",
+          "5000MB": "16:8",
+          "unlimited": "16:8"
+        },
+        {
+          "time_s": 1800,
+          "10MB": "14:3",
+          "50MB": "18:5",
+          "100MB": "18:8",
+          "500MB": "18:13",
+          "1000MB": "18:15",
+          "5000MB": "18:23",
+          "unlimited": "18:24"
+        },
+        {
+          "time_s": 3600,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "20:29",
+          "unlimited": "20:33"
+        },
+        {
+          "time_s": 7200,
+          "10MB": "16:4",
+          "50MB": "20:6",
+          "100MB": "20:9",
+          "500MB": "20:14",
+          "1000MB": "20:16",
+          "5000MB": "21:29",
+          "unlimited": "21:33"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Code under code/ is licensed under MIT (LICENSE); text, tables, and JSON results (including 5 rescued-instance summary entries from the MIT upstream CSV) are licensed under CC BY 4.0 (LICENSE-DATA.txt)."
+title: "Joint Time and Certificate-Size Budget Maps for Vorc vs SCIP on MIPLIB 2017"
+authors:
+  - family-names: "Sato"
+    given-names: "Kenji"
+    affiliation: "phase-shift-research (independent)"
+date-released: "2026-12-31"
+license:
+  - "MIT"
+  - "CC-BY-4.0"
+repository-code: "https://github.com/phase-shift-research/vorc-scip-budget-map"
